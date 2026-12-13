@@ -1,0 +1,19 @@
+طريقة الحصول على APK من الهاتف (تحتاج حساب GitHub مجاني):
+
+1) افتح https://github.com وسجّل الدخول أو أنشئ حساباً.
+2) اضغط + ثم New repository. سمّه GreekLearning واتركه Public أو Private ثم Create repository.
+3) فك ضغط Greek_Learning_Android_Studio_Project.zip على جهازك أولاً. ادخل إلى مجلد Greek_Learning_App_Android.
+4) ارفع محتويات هذا المجلد إلى المستودع الجديد، مع الحفاظ على المجلد المخفي .github وداخله workflows/build-apk.yml.
+   من صفحة المستودع: Add file > Upload files، ثم اختر الملفات/المجلدات. إذا لم يسمح الهاتف برفع المجلد المخفي، أنشئه من Add file > Create new file واكتب المسار:
+   .github/workflows/build-apk.yml
+   ثم انسخ محتوى الملف نفسه من النسخة المرفقة.
+5) بعد اكتمال الرفع، افتح تبويب Actions في المستودع.
+6) اختر Build Greek Learning APK ثم Run workflow.
+7) انتظر حتى تصبح المهمة خضراء (قد يستغرق البناء عدة دقائق).
+8) افتح نتيجة التشغيل وانزل إلى Artifacts، ثم حمّل Greek-Learning-APK.zip.
+9) فك ضغط الملف؛ ستجد app-debug.apk. اضغط عليه وثبّته. قد يطلب أندرويد السماح بالتثبيت من هذا المصدر.
+
+مهم:
+- هذا المسار يبني APK تلقائياً على خوادم GitHub؛ لا تحتاج تثبيت Android Studio أو Android SDK على هاتفك.
+- ملف APK الناتج نسخة Debug للتثبيت والتجربة، وليس إصداراً منشوراً على Google Play.
+- لا تشارك كلمة مرور GitHub أو رموز الدخول مع أي شخص.
